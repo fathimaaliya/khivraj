@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury Vehicle Dealer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+</head>
+<body>
+    <div class="menu-wrapper">
+
+<div class="sidebar" id="sidebar">
+
+    <span class="close-btn" onclick="toggleMenu()">✕</span>
+
+    <a href="#" onclick="openTwoWheelers()">
+        🏍 Two Wheelers <span class="arrow">›</span>
+    </a>
+
+    <a href="#" onclick="openThreeWheelers()">
+        🛺 Three Wheelers <span class="arrow">›</span>
+    </a>
+
+    <a href="#" onclick="openFourWheelers()">
+        🚗 Four Wheelers <span class="arrow">›</span>
+    </a>
+
+    <a href="#services">🔧 Services</a>
+    <a href="#contact">📍 Reach Us Out</a>
+    <a href="#blog">📰 Blog</a>
+
+</div>
+
+
+<div class="sub-sidebar" id="twoWheelers">
+
+    <div class="sub-sidebar-header">
+        <span class="close-btn" onclick="closeSubmenus()">✕</span>
+        <h2>Two Wheelers</h2>
+    </div>
+
+    <div class="vehicle-grid">
+
+        <div class="vehicle-card">
+            <img src="images/activa.jpg">
+            <p>Honda Activa</p>
+        </div>
+
+        <div class="vehicle-card">
+            <img src="images/r15.jpg">
+            <p>Yamaha R15</p>
+        </div>
+
+        <div class="vehicle-card">
+            <img src="images/duke.jpg">
+            <p>KTM Duke</p>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="sub-sidebar" id="threeWheelers">
+
+    <span class="close-btn" onclick="closeSubmenus()">✕</span>
+
+    <h2>Three Wheelers</h2>
+
+    <div class="vehicle-grid">
+
+        <div class="vehicle-card">
+            <img src="images/auto1.jpg">
+            <p>Bajaj RE</p>
+        </div>
+
+        <div class="vehicle-card">
+            <img src="images/auto2.jpg">
+            <p>Piaggio Ape</p>
+        </div>
+
+        <div class="vehicle-card">
+            <img src="images/auto3.jpg">
+            <p>Mahindra Treo</p>
+        </div>
+
+    </div>
+
+</div>
+<div class="sub-sidebar" id="fourWheelers">
+
+    <span class="close-btn" onclick="closeSubmenus()">✕</span>
+
+    <h2>Four Wheelers</h2>
+
+    <div class="vehicle-grid">
+
+        <div class="vehicle-card">
+            <img src="images/creta.jpg">
+            <p>Hyundai Creta</p>
+        </div>
+
+        <div class="vehicle-card">
+            <img src="images/nexon.jpg">
+            <p>Tata Nexon</p>
+        </div>
+
+        <div class="vehicle-card">
+            <img src="images/scorpio.jpg">
+            <p>Mahindra Scorpio</p>
+        </div>
+
+    </div>
+
+</div>
+</div>
+
+<header class="navbar">
+
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+    <div class="logo">
+        <h1>Khivraj</h1>
+        <p>PREMIUM VEHICLES</p>
+    </div>
+
+    <button class="login-btn">Login</button>
+
+</header>
+
+<section class="slideshow">
+
+    <div class="slide active">
+        <img src ="images/ktm2.jpg">
+        <div class="overlay"></div>
+        <div class="caption">
+            <h2>Luxury Redefined</h2>
+            <p>Premium Vehicles For Every Journey</p>
+            <button>Explore Collection</button>
+        </div>
+    </div>
+
+    <div class="slide">
+        <img src="images/triumph.jpg" alt="">
+        <div class="overlay"></div>
+        <div class="caption">
+            <h2>Drive Excellence</h2>
+            <p>World-Class Vehicles & Service</p>
+            <button>View Inventory</button>
+        </div>
+    </div>
+
+        <div class="slide">
+        <img src="images/husqvarna.jpg" alt="">
+        <div class="overlay"></div>
+        <div class="caption">
+            <h2>Drive Excellence</h2>
+            <p>World-Class Vehicles & Service</p>
+            <button>View Inventory</button>
+        </div>
+    </div>
+
+        <div class="slide">
+        <img src="images/auto.avif" alt="">
+        <div class="overlay"></div>
+        <div class="caption">
+            <h2>Drive Excellence</h2>
+            <p>World-Class Vehicles & Service</p>
+            <button>View Inventory</button>
+        </div>
+    </div>
+
+        <div class="slide">
+        <img src="images/gurkha.webp" alt="">
+        <div class="overlay"></div>
+        <div class="caption">
+            <h2>Drive Excellence</h2>
+            <p>World-Class Vehicles & Service</p>
+            <button>View Inventory</button>
+        </div>
+    </div>
+
+</section>
+
+<section class="brands">
+
+    <h2>Our Brands</h2>
+
+<div class="brand-grid">
+
+<a href="bajaj.html" class="brand-link">
+    <div class="brand">
+        <img src="images/Bajaj-logo.jpg" alt="Bajaj">
+    </div>
+</a>
+
+    <div class="brand">
+        <img src="images/KTM-Logo.svg.png" alt="KTM">
+    </div>
+
+    <div class="brand">
+        <img src="images/Husqvarna-Logo-1973.jpg" alt="Husqvarna">
+    </div>
+
+    <div class="brand">
+        <img src="images/Triumph-Logo.png" alt="Triumph">
+    </div>
+
+    <div class="brand">
+        <img src="images/chetak-logo.jpg" alt="Chetak">
+    </div>
+
+    <div class="brand">
+        <img src="images/rynox.jfif" alt="Traveller">
+    </div>
+
+    <div class="brand">
+        <img src="images/Force_Motors_Logo.svg.png" alt="Trax">
+    </div>
+
+    <div class="brand">
+        <img src="images/hyper.jfif" alt="Monobus">
+    </div>
+
+
+
+</div>
+
+</section>
+
+<section class="vehicles">
+
+    <h2>Featured Vehicles</h2>
+    <h3>Two Wheelers</h3>
+
+    <div class="slider-container">
+
+        <button class="nav-btn prev" onclick="slideLeft()">❮</button>
+
+        <div class="vehicle-slider" id="vehicleSlider">
+
+            <div class="card">
+                <img src="images/triumph tracker.webp">
+                <h3>Triumph Tracker</h3>
+                <p>₹3.5 Lakhs</p>
+                <button>View Details</button>
+            </div>
+
+            <div class="card">
+                <img src="images/ktm adventure.webp">
+                <h3>KTM Adventure</h3>
+                <p>₹3.8 Lakhs</p>
+                <button>View Details</button>
+            </div>
+
+            <div class="card">
+                <img src="images/ktm duke.webp">
+                <h3>KTM Duke</h3>
+                <p>₹2.9 Lakhs</p>
+                <button>View Details</button>
+            </div>
+
+            <div class="card">
+                <img src="images/ktm speed twin.avif">
+                <h3>Speed Twin</h3>
+                <p>₹4.5 Lakhs</p>
+                <button>View Details</button>
+            </div>
+
+            <!-- More cards -->
+
+        </div>
+
+        <button class="nav-btn next" onclick="slideRight()">❯</button>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-col">
+            <h3>Other Links</h3>
+            <a href="#">Bajaj Showroom in Bangalore</a>
+            <a href="#">Chetak Showroom in Bangalore</a>
+            <a href="#">KTM Showroom in Bangalore</a>
+            <a href="#">Triumph Showroom in Bangalore</a>
+        </div>
+
+        <div class="footer-col">
+            <h3>Important Links</h3>
+            <a href="#">Locations</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Returns & Refunds</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Shipping Policy</a>
+        </div>
+
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <a href="#">Vehicle Income Calculator</a>
+            <a href="#">Get a Quote</a>
+            <a href="#">About Us</a>
+            <a href="#">Blog</a>
+            <a href="#">Careers</a>
+            <a href="#">Contact Us</a>
+        </div>
+
+        <div class="footer-col">
+            <h3>Connect With Us</h3>
+
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+
+            <p class="phone">+91 90087 05005</p>
+        </div>
+
+    </div>
+
+    <div class="footer-brands">
+
+        <img src="images/Bajaj-logo.jpg" alt="Bajaj">
+
+        <img src="images/chetak-logo.jpg" alt="Chetak">
+
+        <img src="images/KTM-Logo.svg.png" alt="KTM">
+
+        <img src="images/Husqvarna-Logo-1973.jpg" alt="Husqvarna">
+
+    </div>
+
+    <div class="copyright">
+        © 2026 Khivraj Vehicles. All Rights Reserved.
+    </div>
+
+</footer>
+
+<script>
+
+function toggleMenu(){
+    document.getElementById("sidebar").classList.toggle("active");
+}
+
+const slides = document.querySelectorAll(".slide");
+let current = 0;
+
+setInterval(() => {
+
+    slides[current].classList.remove("active");
+
+    current++;
+
+    if(current >= slides.length){
+        current = 0;
+    }
+
+    slides[current].classList.add("active");
+
+}, 4000);
+
+</script>
+
+<script>function closeSubmenus(){
+    document.getElementById("twoWheelers").classList.remove("active");
+    document.getElementById("threeWheelers").classList.remove("active");
+    document.getElementById("fourWheelers").classList.remove("active");
+}
+
+function openTwoWheelers(){
+    closeSubmenus();
+    document.getElementById("twoWheelers").classList.add("active");
+}
+
+function openThreeWheelers(){
+    closeSubmenus();
+    document.getElementById("threeWheelers").classList.add("active");
+}
+
+function openFourWheelers(){
+    closeSubmenus();
+    document.getElementById("fourWheelers").classList.add("active");
+}
+</script>
+<script>
+function slideRight(){
+    document.getElementById('vehicleSlider')
+        .scrollBy({
+            left:350,
+            behavior:'smooth'
+        });
+}
+
+function slideLeft(){
+    document.getElementById('vehicleSlider')
+        .scrollBy({
+            left:-350,
+            behavior:'smooth'
+        });
+}
+</script>
+
+</body>
+</html>

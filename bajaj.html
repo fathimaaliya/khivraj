@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bajaj Vehicles - Khivraj</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f5f5f5;
+}
+
+/* NAVBAR */
+
+.navbar{
+    height:90px;
+    background:#0A2342;
+    border-bottom:3px solid #D4A017;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 50px;
+}
+
+.menu-btn{
+    font-size:35px;
+    color:#D4A017;
+    cursor:pointer;
+}
+
+.logo{
+    text-align:center;
+    font-family:'Cinzel', serif;
+}
+
+.logo h1{
+    color:white;
+    font-size:32px;
+    letter-spacing:4px;
+}
+
+.logo p{
+    color:#D4A017;
+    font-size:11px;
+    letter-spacing:4px;
+}
+
+.login-btn{
+    background:#D4A017;
+    color:#0A2342;
+    border:none;
+    padding:12px 28px;
+    border-radius:30px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* HERO */
+
+.hero {
+    /* Combine your gradient and the image URL here */
+    background: linear-gradient(rgba(15, 18, 20, 0.7), rgba(12, 13, 14, 0.7)), url('images/auto.avif');
+    background-size: cover;
+    background-position: center;
+    height: 550px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content h2{
+    color:white;
+    font-size:50px;
+    font-family:'Cinzel', serif;
+}
+
+.hero-content p{
+    color:#D4A017;
+    margin-top:10px;
+    font-size:20px;
+}
+
+/* VEHICLES */
+
+.vehicles{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    color:#0A2342;
+    font-size:42px;
+    margin-bottom:50px;
+    font-family:'Cinzel', serif;
+}
+
+.vehicle-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    color:#0A2342;
+    margin-bottom:10px;
+}
+
+.card-content p{
+    color:#666;
+    margin-bottom:15px;
+}
+
+.btn{
+    background:#D4A017;
+    color:#0A2342;
+    border:none;
+    padding:12px 20px;
+    border-radius:5px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#0A2342;
+    color:white;
+}
+
+/* FOOTER */
+
+footer{
+    background:#0A2342;
+    color:white;
+    text-align:center;
+    padding:25px;
+    border-top:3px solid #D4A017;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .navbar{
+        padding:0 20px;
+    }
+
+    .logo h1{
+        font-size:24px;
+    }
+
+    .hero-content h2{
+        font-size:32px;
+    }
+
+    .section-title{
+        font-size:30px;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<header class="navbar">
+
+    <div class="menu-btn" onclick="window.location.href='index.html'">☰</div>
+
+    <div class="logo">
+        <h1>Khivraj</h1>
+        <p>PREMIUM VEHICLES</p>
+    </div>
+
+    <button class="login-btn">Login</button>
+
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <!-- The img tag is removed from here -->
+        <h2>BAJAJ VEHICLES</h2>
+        <p>Explore the Complete Bajaj Range</p>
+    </div>
+</section>
+
+<section class="vehicles">
+
+    <h2 class="section-title">Our Bajaj Collection</h2>
+
+    <div class="vehicle-grid">
+
+        <div class="card">
+            <img src="images/pulsar.avif" alt="">
+            <div class="card-content">
+                <h3>Bajaj Pulsar</h3>
+                <p>Premium Electric Scooter</p>
+                <button class="btn">View Details</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/" alt="">
+            <div class="card-content">
+                <h3>Pulsar NS200</h3>
+                <p>Powerful Sports Motorcycle</p>
+                <button class="btn">View Details</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/pulsar220.jpg" alt="">
+            <div class="card-content">
+                <h3>Pulsar 220F</h3>
+                <p>Legendary Touring Machine</p>
+                <button class="btn">View Details</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/dominar400.jpg" alt="">
+            <div class="card-content">
+                <h3>Dominar 400</h3>
+                <p>Adventure Touring Motorcycle</p>
+                <button class="btn">View Details</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/freedom125.jpg" alt="">
+            <div class="card-content">
+                <h3>Freedom 125</h3>
+                <p>India's First CNG Bike</p>
+                <button class="btn">View Details</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/re-auto.jpg" alt="">
+            <div class="card-content">
+                <h3>Bajaj RE</h3>
+                <p>Popular Three Wheeler</p>
+                <button class="btn">View Details</button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Khivraj Premium Vehicles. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+```
